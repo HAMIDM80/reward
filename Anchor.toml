@@ -1,0 +1,24 @@
+[toolchain]
+anchor_version = "0.31.0"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[programs.devnet]
+staking = "UC4HC288GhS7u2DCULusEPWpJT47YtT8VdxZbhZriDJ"
+
+[programs.mainnet]
+staking = "UC4HC288GhS7u2DCULusEPWpJT47YtT8VdxZbhZriDJ"
+
+[programs.localnet]
+staking = "UC4HC288GhS7u2DCULusEPWpJT47YtT8VdxZbhZriDJ"
+
+[registry]
+url = "https://api.github.com/repos/coral-xyz/anchor/releases/latest"
+
+[test]
+startup_wait = 20000
+
+[scripts]
+test = "npx mocha --require ts-node/register --extension ts --timeout 1000000 tests/**/*.ts"
